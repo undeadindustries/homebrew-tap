@@ -5,21 +5,21 @@
 class Sagittarius < Formula
   desc "Go AI agent CLI for building large projects, adminning systems, or personal assistance"
   homepage "https://github.com/undeadindustries/sagittarius"
-  version "0.30.2"
+  version "0.30.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.2/sagittarius_0.30.2_darwin_amd64.tar.gz"
-      sha256 "5950c7256ce5d03f72eea314897e9ea4180e5568ce1d4d94de3481fbcf0c193b"
+      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.3/sagittarius_0.30.3_darwin_amd64.tar.gz"
+      sha256 "4d44a026d22aaff733c484bca0c41941e6126d98e898b33b8ba1e57add91ee88"
 
       define_method(:install) do
         bin.install "sagittarius"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.2/sagittarius_0.30.2_darwin_arm64.tar.gz"
-      sha256 "354e2d5552fe31644df414ca307f7ab3c61d0edf5fe7213eaf1c84e07b67c050"
+      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.3/sagittarius_0.30.3_darwin_arm64.tar.gz"
+      sha256 "7beccc7bb9ae97e0cdac1f8fdc8a7b38c9de5292d812a3a3668e15ad49009a36"
 
       define_method(:install) do
         bin.install "sagittarius"
@@ -29,16 +29,16 @@ class Sagittarius < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.2/sagittarius_0.30.2_linux_amd64.tar.gz"
-      sha256 "c3138e257c8645b3662c14724b35a7959a81d457c609e860a8394f9dfd8ce524"
+      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.3/sagittarius_0.30.3_linux_amd64.tar.gz"
+      sha256 "b0bf05922511393f7bf7d77ccd73c697628cb3bea3b40b6d9a245798e6896855"
 
       define_method(:install) do
         bin.install "sagittarius"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.2/sagittarius_0.30.2_linux_arm64.tar.gz"
-      sha256 "e728de96859e2f72e7cedeb999911c01e03f628a68d2dc59dbd542a83c712650"
+      url "https://github.com/undeadindustries/sagittarius/releases/download/v0.30.3/sagittarius_0.30.3_linux_arm64.tar.gz"
+      sha256 "16c7158a169cc22b26feeffd95f37f3fb28db881efb8fe14c1c9231f234d8389"
 
       define_method(:install) do
         bin.install "sagittarius"
